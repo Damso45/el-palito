@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EL-DUC CAPITAL | Nos projets</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin:0;
+    background:#080f1e;
+    color:white;
+    font-family:Inter,sans-serif;
+}
+header {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:22px 7%;
+    background:#101a2c;
+    border-bottom:1px solid rgba(229,189,89,.3);
+}
+.logo {
+    font-size:25px;
+    font-weight:800;
+    color:#e5bd59;
+}
+.logo span {
+    color:white;
+}
+header a {
+    color:#e5bd59;
+    text-decoration:none;
+    font-weight:600;
+}
+.container {
+    max-width:1150px;
+    margin:auto;
+    padding:55px 25px;
+}
+.intro {
+    text-align:center;
+    margin-bottom:45px;
+}
+.intro small {
+    color:#e5bd59;
+    letter-spacing:3px;
+}
+.intro h1 {
+    font-size:38px;
+    margin:18px 0;
+}
+.intro p {
+    color:#aebbd0;
+    line-height:1.8;
+}
+.project-grid {
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+.card {
+    background:linear-gradient(145deg,#192b48,#101a2c);
+    border:1px solid rgba(229,189,89,.25);
+    border-radius:18px;
+    padding:28px;
+    transition:.3s;
+}
+.card:hover {
+    transform:translateY(-7px);
+    border-color:#e5bd59;
+}
+.icon {
+    font-size:42px;
+}
+.card h2 {
+    color:#e5bd59;
+    margin-top:20px;
+}
+.card p {
+    color:#b9c5d7;
+    line-height:1.8;
+    min-height:75px;
+}
+.card button {
+    padding:13px 20px;
+    background:linear-gradient(135deg,#f5d88d,#c18a32);
+    color:#101827;
+    border:none;
+    border-radius:8px;
+    font-weight:700;
+    cursor:pointer;
+}
+.notice {
+    margin-top:40px;
+    padding:18px;
+    background:#17243a;
+    border:1px solid rgba(229,189,89,.3);
+    border-radius:10px;
+    color:#e5bd59;
+    line-height:1.8;
+}
+footer {
+    text-align:center;
+    padding:30px;
+    color:#8998ae;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">EL-DUC <span>CAPITAL</span></div>
+    <a href="dashboard.html">← Retour au tableau de bord</a>
+</header>
+
+<main class="container">
+
+    <div class="intro">
+        <small>INVESTIR • INNOVER • CONSTRUIRE</small>
+        <h1>Nos projets économiques</h1>
+        <p>
+            Découvrez les différents domaines d'activité
+            présentés par EL-DUC CAPITAL.
+        </p>
+    </div>
+
+    <div class="project-grid">
+
+        <div class="card">
+            <div class="icon">🌱</div>
+            <h2>Agriculture</h2>
+            <p>
+                Présentation de projets agricoles,
+                de production et de développement rural.
+            </p>
+            <button onclick="alert('Présentation agricole : démonstration')">
+                Découvrir →
+            </button>
+        </div>
+
+        <div class="card">
+            <div class="icon">🏢</div>
+            <h2>Commerce</h2>
+            <p>
+                Présentation d'initiatives commerciales
+                et de développement des entreprises.
+            </p>
+            <button onclick="alert('Présentation commerciale : démonstration')">
+                Découvrir →
+            </button>
+        </div>
+
+        <div class="card">
+            <div class="icon">💡</div>
+            <h2>Innovation</h2>
+            <p>
+                Découverte de projets technologiques
+                et de solutions innovantes.
+            </p>
+            <button onclick="alert('Présentation innovation : démonstration')">
+                Découvrir →
+            </button>
+        </div>
+
+    </div>
+
+    <div class="notice">
+        <strong>INTERFACE DE DÉMONSTRATION</strong><br>
+        Les projets présentés sont fictifs.
+        Les fonctionnalités de financement seront installées ultérieurement.
+        Aucune opération financière réelle n'est effectuée.
+    </div>
+
+</main>
+
+<footer>
+    © 2026 EL-DUC CAPITAL — Tous droits réservés.
+</footer>
+
+</body>
+</html>

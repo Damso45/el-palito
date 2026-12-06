@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EL-DUC CAPITAL | Mon profil</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin:0;
+    background:#080f1e;
+    color:white;
+    font-family:Inter,sans-serif;
+}
+header {
+    padding:22px 7%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#101a2c;
+    border-bottom:1px solid rgba(229,189,89,.3);
+}
+.logo {font-size:25px;font-weight:800;color:#e5bd59;}
+.logo span {color:white;}
+header a {color:#e5bd59;text-decoration:none;}
+.container {max-width:850px;margin:55px auto;padding:20px;}
+.profile-card {
+    background:linear-gradient(145deg,#192b48,#101a2c);
+    border:1px solid rgba(229,189,89,.3);
+    border-radius:20px;
+    padding:40px;
+    text-align:center;
+}
+.avatar {
+    width:100px;height:100px;
+    border-radius:50%;
+    background:linear-gradient(135deg,#f5d88d,#b88628);
+    display:flex;align-items:center;justify-content:center;
+    margin:0 auto 20px;
+    color:#101827;font-size:35px;font-weight:800;
+}
+h1 {color:#e5bd59;}
+.subtitle {color:#aebbd0;}
+.details {
+    margin-top:35px;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:15px;
+    text-align:left;
+}
+.detail {
+    padding:20px;
+    background:#101a2c;
+    border-radius:12px;
+    border:1px solid rgba(229,189,89,.15);
+}
+.detail small {color:#aebbd0;}
+.detail p {font-weight:600;margin-bottom:0;overflow-wrap:anywhere;}
+.status {
+    display:inline-block;
+    padding:9px 18px;
+    border-radius:20px;
+    background:#263b32;
+    color:#8ee0a8;
+    margin-top:15px;
+}
+button {
+    margin-top:30px;
+    padding:14px 25px;
+    border:0;border-radius:8px;
+    background:linear-gradient(135deg,#f5d88d,#b88628);
+    color:#101827;font-weight:700;cursor:pointer;
+}
+.notice {
+    margin-top:25px;
+    padding:18px;
+    background:#17243a;
+    border:1px solid rgba(229,189,89,.3);
+    border-radius:10px;
+    color:#e5bd59;
+    line-height:1.8;
+}
+@media(max-width:600px) {
+    .details {grid-template-columns:1fr;}
+    .profile-card {padding:25px 18px;}
+    header {gap:15px;flex-wrap:wrap;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">EL-DUC <span>CAPITAL</span></div>
+    <a href="dashboard.html">← Tableau de bord</a>
+</header>
+
+<main class="container">
+
+<div class="profile-card">
+
+    <div class="avatar">ED</div>
+
+    <h1>Mon profil</h1>
+    <p class="subtitle">Bienvenue dans votre espace personnel.</p>
+
+    <div class="status">● Compte de démonstration</div>
+
+    <div class="details">
+
+        <div class="detail">
+            <small>Nom complet</small>
+            <p>Membre EL-DUC</p>
+        </div>
+
+        <div class="detail">
+            <small>Adresse e-mail</small>
+            <p>Non renseignée</p>
+        </div>
+
+        <div class="detail">
+            <small>Identifiant</small>
+            <p>ELDUC-DEMO-001</p>
+        </div>
+
+        <div class="detail">
+            <small>Date d'inscription</small>
+            <p>Non définie</p>
+        </div>
+
+    </div>
+
+    <button onclick="alert('Modification du profil : fonctionnalité à venir.')">
+        Modifier mon profil
+    </button>
+
+    <div class="notice">
+        <strong>MODE DÉMONSTRATION</strong><br>
+        Ces informations sont fictives. La gestion réelle des comptes sera installée ultérieurement.
+    </div>
+
+</div>
+
+</main>
+
+</body>
+</html>

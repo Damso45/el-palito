@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EL-DUC CAPITAL</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>EL-DUC <span>CAPITAL</span></h1>
+
+    <nav>
+        <a href="#">Accueil</a>
+        <a href="#projets">Projets</a>
+        <a href="#apropos">À propos</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <button onclick="ouvrirConnexion()">Espace membre</button>
+</header>
+
+<section class="hero">
+    <h2>BÂTISSONS ENSEMBLE<br>VOTRE AVENIR</h2>
+
+    <p>
+        Découvrez une nouvelle vision de l'investissement
+        et participez au financement de projets économiques réels.
+    </p>
+
+    <button onclick="ouvrirInscription()">
+        Rejoindre EL-DUC
+    </button>
+</section>
+
+<section id="projets" class="contenu">
+    <h2>Nos domaines d'activité</h2>
+
+    <div class="cartes">
+        <div class="carte">
+            <h3>Agriculture</h3>
+            <p>Découvrir des projets agricoles.</p>
+        </div>
+
+        <div class="carte">
+            <h3>Commerce</h3>
+            <p>Découvrir des projets commerciaux.</p>
+        </div>
+
+        <div class="carte">
+            <h3>Innovation</h3>
+            <p>Soutenir des initiatives innovantes.</p>
+        </div>
+    </div>
+</section>
+
+<section id="apropos" class="contenu">
+    <h2>À propos de EL-DUC CAPITAL</h2>
+    <p>
+        EL-DUC CAPITAL est une plateforme dédiée
+        à la présentation et au financement de projets
+        économiques innovants.
+    </p>
+</section>
+
+<section id="contact" class="contenu">
+    <h2>Contact</h2>
+    <p>Bienvenue sur EL-DUC CAPITAL.</p>
+</section>
+
+<div id="fenetre" class="modal">
+
+    <div class="modal-contenu">
+
+        <span class="fermer" onclick="fermerFenetre()">×</span>
+
+        <h2 id="titre-formulaire">Connexion</h2>
+
+        <form onsubmit="seConnecter(event)">
+
+            <input type="text" id="nom" placeholder="Nom complet">
+
+            <input type="email" placeholder="Adresse e-mail" required>
+
+            <input type="password" placeholder="Mot de passe" required>
+
+            <button type="submit">Démonstration uniquement</button>
+
+        </form>
+
+        <p id="message"></p>
+
+        <p class="changement" onclick="changerFormulaire()">
+            Créer un compte / Se connecter
+        </p>
+
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 EL-DUC CAPITAL - Tous droits réservés.</p>
+    <p>Démo : aucune opération financière réelle.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
